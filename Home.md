@@ -1,0 +1,24 @@
+Welcome to the kubernetes-for-windows wiki!
+
+# setup ansible in windows system
+
+Setup WSL with ubuntu in windows
+
+<pre>
+apt-get update
+apt-get -y dist-upgrade
+apt-get -y install software-properties-common
+apt-add-repository -y ppa:ansible/ansible
+apt-get update
+apt-get install -y ansible python-pip 
+pip install pywinrm
+</pre>
+# To view the current listeners that are running on the WinRM service, run the following command:
+<pre>
+winrm enumerate winrm/config/Listener
+</pre>
+
+<pre>
+winrm quickconfig -transport:https for HTTPS
+</pre>
+
