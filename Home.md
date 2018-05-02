@@ -22,3 +22,15 @@ winrm enumerate winrm/config/Listener
 winrm quickconfig -transport:https for HTTPS
 </pre>
 
+create user in  linux
+<pre>
+adduser ubuntu
+password= ubuntu
+
+enable sudo
+ubuntu ALL=(ALL:ALL) ALL
+</pre>
+
+enable ports 5986 and 5985 on windows to access WinRm
+ 
+
