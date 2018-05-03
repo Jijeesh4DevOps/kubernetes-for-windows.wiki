@@ -15,6 +15,14 @@ pip install pywinrm
 </pre>
 # To view the current listeners that are running on the WinRM service, run the following command:
 <pre>
+To use this script, run the following in PowerShell:
+
+$url = "https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1"
+$file = "$env:temp\ConfigureRemotingForAnsible.ps1"
+
+(New-Object -TypeName System.Net.WebClient).DownloadFile($url, $file)
+
+powershell.exe -ExecutionPolicy ByPass -File $file
 winrm enumerate winrm/config/Listener
 </pre>
 
