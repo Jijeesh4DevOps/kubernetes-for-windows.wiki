@@ -26,9 +26,7 @@ powershell.exe -ExecutionPolicy ByPass -File $file
 winrm enumerate winrm/config/Listener
 </pre>
 
-<pre>
-winrm quickconfig -transport:https for HTTPS
-</pre>
+
 
 create user in  linux
 <pre>
