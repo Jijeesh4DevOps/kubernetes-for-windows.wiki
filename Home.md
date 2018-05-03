@@ -30,7 +30,11 @@ password= ubuntu
 enable sudo
 ubuntu ALL=(ALL:ALL) ALL
 </pre>
-
+<pre>
 enable ports 5986 and 5985 on windows to access WinRm
- 
+ </pre>
+install chocolety package manager in windows
+<pre>
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+</pre>
 
