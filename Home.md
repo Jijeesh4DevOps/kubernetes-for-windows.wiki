@@ -44,3 +44,7 @@ install chocolety package manager in windows
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 </pre>
 
+Edit username and password is located under
+ansible/group_vars/
+
+also edit inventory file for the host system
