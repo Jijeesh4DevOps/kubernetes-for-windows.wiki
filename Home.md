@@ -48,3 +48,21 @@ Edit username and password is located under
 ansible/group_vars/
 
 also edit inventory file for the host system
+# Install Kubernetes packages using install-kubernetes.yml playbook 
+In order to install basic Kubernetes packages on Windows and Linux nodes, run install-kubernetes.yml playbook:
+<pre>
+sh installk8s-node.sh
+or
+ansible-playbook -i inventory install-kubernetes.yml
+</pre>
+#  Create Kubernetes cluster with kubeadm using create-kubeadm-cluster.yml
+
+<pre>
+sh create-kubeadm-cluster.sh
+
+Or
+
+ansible-playbook -i inventory create-kubeadm-cluster.yml --tags=init
+</pre>
+
+
