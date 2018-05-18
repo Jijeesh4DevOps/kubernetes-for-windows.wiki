@@ -19,13 +19,20 @@ A recently-updated, Centos-like Linux machine is required to follow along. Windo
 ## Preparing the Master ##
 First, install all of the pre-requisites:
 
-play #2 (all-centos): Install kubernetes on centos nodes	
-    tasks:
-      centos/common : Update all packages to the latest version	
+(all-centos): Install kubernetes on centos nodes
+	
+    Update all packages to the latest version	
 ```
 sudo yum -y update
 ```
-      centos/common : Update sysctl	TAGS: []
+swap - disable swap
+```
+swapoff --all
+```
+       Update sysctl
+```
+
+```
       centos/common : Get old hostname	TAGS: [init, join]
       centos/common : Change hostname	TAGS: [init, join]
       centos/common : Update /etc/hosts	TAGS: [init, join]
